@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar sesion</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="login.js" defer></script>
+</head>
+<body>
+    <main>
+        <div class="form-container">
+            <h1>iniciar sesion</h1>
+            <p>Ingresa tus credenciales para acceder al area de administracion</p>
+            <form id="login-form">
+                <label for="user" class="sr-only">user</label>
+                <input type="text" id="user" name="user" placeholder="Nombre de usuario">
+                <label for="password" class="sr-only"></label>
+                <input type="password" id="password" name="password" placeholder="contraseña">
+                <button type="submit">Iniciar Sesion</button>
+                <p class="error escondido">Error al iniciar sesion</p>
+            </form>
+            <p>¿Todavia no tienes una cuenta? - <a href="/register">registrate</a></p>
+        </div>
+    </main>
+</body>
+
+</html>
